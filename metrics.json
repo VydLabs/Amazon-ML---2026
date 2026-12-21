@@ -1,0 +1,31 @@
+{
+  "fit_pairs": 2030576,
+  "training_candidates": 29085695,
+  "fit_positives": 538692,
+  "calibration": {
+    "threshold": 0.63,
+    "macro_f05": 0.9070292399647135,
+    "references": 220563,
+    "true_links": 764063,
+    "candidate_recall": 0.9111748638528498,
+    "true_positive": 638892,
+    "false_positive": 20415,
+    "false_negative": 125171,
+    "blocked_out": 67868,
+    "singletons": 12298,
+    "correct_empty": 10749
+  },
+  "holdout": {
+    "threshold": 0.63,
+    "macro_f05": 0.9073025761755036,
+    "references": 220773,
+    "true_links": 765614,
+    "candidate_recall": 0.911777997790009,
+    "true_positive": 640792,
+    "false_positive": 20292,
+    "false_negative": 124822,
+    "blocked_out": 67544,
+    "singletons": 12241,
+    "correct_empty": 10711
+  }
+}

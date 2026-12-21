@@ -2,3 +2,9 @@ dataset/
 tmp_test/
 **/__pycache__/
 .DS_Store
+
+.venv/
+.work/
+output/
+*_submission.zip
+*.ubj
