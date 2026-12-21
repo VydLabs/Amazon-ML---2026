@@ -7,12 +7,12 @@ permissions:
   contents: write
 jobs:
   install:
-    if: github.event.before == '74f9ecdac404f148b63542f3ef15071e797b4e11'
+    if: github.event.before == '8615d593cdd78b3a092560b2eaf0b822ad0e9efd'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Replace the prototype and run the synthetic regression suite
@@ -219,6 +219,9 @@ jobs:
           numpy==2.3.5
           scipy==1.17.0
           xgboost-cpu==3.5.0
+          joblib==1.5.3
+          scikit-learn==1.8.0
+          threadpoolctl==3.6.0
           END_OF_SOURCE
           cat > code/business_entity_resolution/src/retrieve.cpp <<'END_OF_SOURCE'
           // Country-scoped reverse blocking. The S1 index stays resident, targets stream
